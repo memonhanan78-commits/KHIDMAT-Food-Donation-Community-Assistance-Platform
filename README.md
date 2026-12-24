@@ -1,0 +1,1 @@
+# KHIDMAT-Food-Donation-Community-Assistance-Platform
